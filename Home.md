@@ -1,0 +1,1 @@
+Welcome to the vehnet wiki! This repository will be updated during the vehicle network research process.
